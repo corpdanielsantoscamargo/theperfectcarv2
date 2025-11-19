@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Perfect Car</title>
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+    <div class="backgronud-black">
+        <header>
+
+
+
+            <div class="container">
+                <nav>
+                    <div class="logo">
+                        <a href="index.html">
+                            <img src="img/traced-Projeto_Site_Carros.png" alt="Logo-da-loja" width="350px"
+                                height="200px">
+                        </a>
+                    </div> <!--End logo-->
+
+
+                    <div class="usuario" onclick="toggleUser()">
+                        <img src="img/user.png" alt="usuario" width="65px" width="20%" height="20%">
+                    </div> <!--end usuario-->
+                    <div class="ajuste-usua">
+                        <ul class="user" id="user">
+                            <img src="img/user.png" alt="login" width="20%" class="login">
+
+                            <legend>Login</legend>
+                            <label for="email">E-mail</label>
+                            <br>
+                            <input type="text" name="email" id="" placeholder="E-mail" size="20">
+                            <br>
+                            <br>
+                            <label for="senha">Senha</label>
+                            <br>
+                            <input type="password" name="senha" id="" placeholder="Senha">
+                            <input type="submit" name="Entrar" value="Entrar    ">
+                            <a href="#">esqueci a senha</a>
+                            <br>
+                            <a href="#">Crie a sua aqui</a>
+
+                        </ul>
+
+                    </div>
+
+                    <div class="menu-btn" onclick="toggleMenu()">
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                    </div> <!--end hamb-menu-->
+
+                    <div class="ajuste-menu">
+                        <ul class="menu" id="menu">
+                            <img src="img/traced-Projeto_Site_Carros.png" alt="" width="200px">
+                            <img src="img/car.png" alt="" width="45px" class="icon"><a href=""> Veículos</a>
+                            <img src="img/compras.png" alt="" width="45px" class="icon"><a href="#"> Compra</a>
+                            <img src="img/servicos.png" alt="" width="45px" class="icon"><a href="servicos.html">
+                                Serviços</a>
+                            <img src="img/support.png" alt="" width="45px" class="icon"><a
+                                href="https://web.whatsapp.com/" target="_blank"> Fale conosco</a>
+                        </ul> <!--end ul menu-->
+                    </div>
+                </nav> <!--end naV-->
+            </div><!--end container-->
+        </header> <!-- end header-->
+        <hr class="hr1">
+        <main>
+            <!--Tirrar essa parete tarmen-->
+            <div class="seach-box">
+                <input type="text" class="seach-txt" placeholder="Pesquisar">
+                <a href="" class="seach-btn">
+                    <img src="img/loupe.png" alt="lupa" height="20px" width="20px">
+                </a>
+            </div>
+
+            <div class="slider">
+
+                <div class="slides">
+                    <!--RADIO BUTTON-->
+                    <input type="radio" name="radio-btn" id="radio1">
+                    <input type="radio" name="radio-btn" id="radio2">
+                    <input type="radio" name="radio-btn" id="radio3">
+                    <input type="radio" name="radio-btn" id="radio4">
+                    <input type="radio" name="radio-btn" id="radio5">
+                    <!--fim radio button-->
+
+                    <!--slide imags-->
+                    <div class="slide-first">
+                        <img src="img/audi.jpg" alt="audi-carro" width="1500px" height="550px">
+                    </div>
+
+                    <div class="slide">
+                        <img src="img/bmw.jpg" alt="bmw-carro" width="1500px" height="550px">
+                    </div>
+
+                    <div class="slide">
+                        <img src="img/byd.jpg" alt="byd-carro" width="1500px" height="550px">
+                    </div>
+
+                    <div class="slide">
+                        <img src="img/honda.jpg" alt="honda-carro" width="1500px" height="550px">
+                    </div>
+
+                    <div class="slide">
+                        <img src="img/civic.jpg" alt="toyota-carro" width="1500px" height="550px">
+                    </div>
+                    <!--Fim Slide images-->
+
+                    <!--Navigation auto-->
+
+                    <div class="navigation-auto">
+                        <div class="auto-btn1"></div>
+                        <div class="auto-btn2"></div>
+                        <div class="auto-btn3"></div>
+                        <div class="auto-btn4"></div>
+                        <div class="auto-btn5"></div>
+                    </div>
+                    <!--fim navigatio-->
+
+                </div><!--end slide-->
+
+
+                <div class="manual-navigation">
+                    <label for="radio1" class="manual-btn"></label>
+                    <label for="radio2" class="manual-btn"></label>
+                    <label for="radio3" class="manual-btn"></label>
+                    <label for="radio4" class="manual-btn"></label>
+                    <label for="radio5" class="manual-btn"></label>
+                </div>
+            </div>
+            <hr>
+            <!-- fazendo os cards das marcas -->
+            <section class="Marcas-oficiais">
+                <h2>Marcas oficiais</h2>
+
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+
+                        <div class="container-dos-cards">
+                            <div class="swiper-slide card">
+                                <img src="img-logo-marca/logo-audi.jpg" alt="AUDI" width="70px" height="70px">
+                            </div>
+
+                            <div class="swiper-slide card">
+                                <img src="img-logo-marca/logo-honda.jpg" alt="HONDA" width="40px" height="40px">
+                            </div>
+
+                            <div class="swiper-slide card">
+                                <a href="toyota.html">
+                                    <img src="img-logo-marca/logo-toyoya.jpg" alt="TOYOTA" width="40px" height="40px">
+                                </a>
+                            </div>
+
+                            <div class="swiper-slide card">
+                                <img src="img-logo-marca/logo-bmw.jpg" alt="BMW" width="40px" height="40px">
+                            </div>
+
+                            <div class="swiper-slide card">
+                                <img src="img-logo-marca/logo-byd.jpg" alt="BYD" width="40px" height="40px">
+                            </div>
+                        </div> <!-- end container-dos-cards -->
+
+                    </div> <!-- end div swiper-wrapper -->
+
+                    <div class="swiper-pagination"></div>
+
+                </div> <!-- end div swiper mySwiper -->
+
+            </section> <!-- end section -->
+
+        </main>
+
+        </main>
+        <section class="carros">
+            <div class="container-car">
+                <div class="img-carro1">
+                    <img src="img/img-carro1.jpg" alt="carro-azul">
+                </div><!--end carro1-->
+
+                <div class="sobre-car1">
+                    <p>Nascido da genialidade de Carroll Shelby, que uniu um leve chassi britânico da AC Cars a um
+                        potente motor V8 da Ford nos anos 60. Esse "roadster" anglo-americano não só dominou as pistas
+                        de corrida, mas também se tornou um dos carros mais desejados e replicados da história
+                        automotiva.</p>
+                </div>
+        </section> <!--end carris-->
+
+        <section class="carros-2">
+            <div class="container-car2">
+                <div class="sobre-car2">
+                    <p>Criado na Alemanha antes da Segunda Guerra, o Fusca chegou ao Brasil em 1950, iniciando sua
+                        produção nacional em 1959. Com seu design carismático, motor traseiro refrigerado a ar e fama de
+                        inquebrável, tornou-se mais que um carro: foi um verdadeiro membro da família para milhões de
+                        brasileiros.</p>
+                </div><!--end carros-->
+                <div class="img-car-2">
+                    <img src="img/img-carro2.jpg" alt="">
+                </div>
+            </div><!--end containder car2-->
+        </section><!--end sect2-->
+        <hr>
+
+
+        <!--localização-->
+        <div class="container-map">
+            <div class="seach-localizacao">
+                <input type="text" class="seach-map" placeholder="Digite o Seu Estado">
+                <a href="#" class="seach-btn">
+                    <img src="img/loupe.png" alt="lupa" height="20px" width="20px">
+                </a>
+            </div>
+            <div class="map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d58523.04742484245!2d-46.33816823827858!3d-23.543632994241197!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sperfect%20car!5e0!3m2!1spt-BR!2sbr!4v1763490745399!5m2!1spt-BR!2sbr"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+
+
+        <br>
+        <hr>
+        <br>
+
+        <footer>
+            <div class="container">
+
+                <!-- COLUNA ESQUERDA -->
+                <ul>
+                    <h3>Fale Conosco</h3>
+                    <p>Para Você</p>
+                    <p>Quem Somos</p>
+                    <p>Trabalhe com a gente</p>
+                </ul>
+
+                <!-- COLUNA CENTRAL (IMAGEM) -->
+                <div class="logo-footer">
+                    <img src="img/traced-Projeto_Site_Carros.png" alt="Logo-da-loja" width="350px" height="200px">
+                </div>
+
+                <!-- COLUNA DIREITA -->
+                <ul>
+                    <h3>Nos contate</h3>
+                    <li>11 98765-4301</li>
+                    <li>theperfectcar@hotmail.com</li>
+                    <li>Brasil</li>
+
+                    <div class="redes-sociais">
+                        <img src="img/icons8-instagram-logo-48.png" alt="https://www.instagram.com">
+                        <img src="img/icons8-whatsapp-48.png" alt="WhatsApp">
+                        <img src="img/icons8-telegram-logo-48.png" alt="Telegram">
+                    </div>
+                </ul>
+
+            </div>
+
+
+
+
+        </footer>
+
+
+        <script src="script.js"></script>
+    </div><!--Fim backgronud-black-->
+
+</body>
+
+</html>
